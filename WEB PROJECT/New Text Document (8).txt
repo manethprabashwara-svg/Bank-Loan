@@ -1,0 +1,6 @@
+🧪 Test Accounts
+Username	Password	Role
+admin1	adminpass	admin
+customer1	custpass	customer
+officer1	officerpass	loan_officer
+

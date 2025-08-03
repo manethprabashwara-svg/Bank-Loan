@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Dashboard - Loan Management System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Admin Panel</h2>
+    <a class="nav-link" href="loanstatus.html">Loan Status</a>
+    <a class="nav-link" href="loanUIforofficer.html">Approvals</a>
+    <button class="nav-link">Manage Users</button>
+    <button class="nav-link" id="logoutBtn">Logout</button>
+  </div>
+
+  <div class="main-content">
+    <h1>Welcome Admin</h1>
+    <div class="crud-section">
+      <h2>User Management (CRUD)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Username</th>
+            <th>Role</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="userTable">
+          <!-- Users will be loaded here -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</body>
+</html>

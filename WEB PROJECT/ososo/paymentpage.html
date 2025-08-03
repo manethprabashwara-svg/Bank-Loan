@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loan Payment - Loan Management System</title>
+  
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="payment-box">
+    <h2>Make a Payment</h2>
+    <form id="paymentForm">
+      <label for="outstanding">Outstanding Loan Amount (LKR)</label>
+      <div class="readonly-box" id="outstandingAmount">150,000</div>
+
+      <label for="payAmount">Amount to Pay (LKR)</label>
+      <input type="number" id="payAmount" name="payAmount" placeholder="Enter amount to pay" />
+
+      <label for="paymentMethod">Payment Method</label>
+      <select id="paymentMethod" name="paymentMethod">
+        <option value="">-- Select Payment Method --</option>
+        <option value="bank">Bank Transfer</option>
+        <option value="card">Credit/Debit Card</option>
+        <option value="upi">UPI</option>
+      </select>
+
+      <div class="error" id="errorMsg"></div>
+
+      <button type="submit">Confirm Payment</button>
+    </form>
+  </div>
+
+  
+
+</body>
+</html>

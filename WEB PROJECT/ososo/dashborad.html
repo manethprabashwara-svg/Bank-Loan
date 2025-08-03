@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Customer Dashboard - Bank Loan</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Bank Loan</h2>
+    <a class="nav-link" href="loanUIforuser.html">Apply Loan</a>
+    <a class="nav-link" href="loanstatus.html">Loan Status</a>
+    <a class="nav-link" href="paymentpage.html">Repay Loan</a>
+    <a class="nav-link" href="profile.html">Edit Profile</a>
+    <button class="nav-link" id="logoutBtn">Logout</button>
+  </div>
+
+  <div class="main-content">
+    <h1>Welcome, <span id="userName">User</span></h1>
+    <p>Role: <strong><span id="userRole">Customer</span></strong></p>
+    <div class="role-actions" id="actionArea">
+      <div class="action-card">
+        <h3>Apply for a Loan</h3>
+        <p>Start a new loan application process online.</p>
+        <a href="loanUIforuser.html" class="btn">Apply Loan</a>
+      </div>
+      <div class="action-card">
+        <h3>Loan Status</h3>
+        <p>Check current application status: Pending, Approved or Rejected.</p>
+        <a href="loanstatus.html" class="btn">View Status</a>
+      </div>
+      <div class="action-card">
+        <h3>Repay Your Loan</h3>
+        <p>Make payments securely toward your active loan.</p>
+        <a href="paymentpage.html" class="btn">Repay Now</a>
+      </div>
+      <div class="action-card">
+        <h3>Edit Your Profile</h3>
+        <p>Update your personal information or account details.</p>
+        <a href="profile.html" class="btn">Edit Profile</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loan Status - Loan Management System</title>
+  
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Loan Management System</h1>
+  </header>
+
+  <div class="container">
+    <h2>Your Loan Applications</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Application ID</th>
+          <th>Loan Type</th>
+          <th>Amount</th>
+          <th>Status</th>
+          <th>Loan Agreement</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>#LN1001</td>
+          <td>Personal Loan</td>
+          <td>LKR 150,000</td>
+          <td class="status pending">Pending</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>#LN1002</td>
+          <td>Home Loan</td>
+          <td>LKR 2,000,000</td>
+          <td class="status approved">Approved</td>
+          <td><a href="loan_agreement_sample.pdf" class="download-link" download>Download</a></td>
+        </tr>
+        <tr>
+          <td>#LN1003</td>
+          <td>Vehicle Loan</td>
+          <td>LKR 900,000</td>
+          <td class="status rejected">Rejected</td>
+          <td>-</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>

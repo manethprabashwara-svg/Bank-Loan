@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loan Approval - Loan Management System</title>
+  
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Loan Management System - Approval Dashboard</h1>
+  </header>
+
+  <div class="container">
+    <h2>Pending Loan Applications</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Loan Type</th>
+          <th>Amount</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="applicationTable">
+        <tr>
+          <td>Nadun Maneth</td>
+          <td>Personal Loan</td>
+          <td>LKR 150,000</td>
+          <td class="status" id="status1">Pending</td>
+          <td>
+            <button class="view-btn" onclick="viewApplication('Nadun Maneth', 'Personal Loan', 'LKR 150,000')">View</button>
+            <button class="approve-btn" onclick="updateStatus('status1', 'Approved')">Approve</button>
+            <button class="reject-btn" onclick="updateStatus('status1', 'Rejected')">Reject</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Migara Miniruwan</td>
+          <td>Home Loan</td>
+          <td>LKR 2,000,000</td>
+          <td class="status" id="status2">Pending</td>
+          <td>
+            <button class="view-btn" onclick="viewApplication('Migara Miniruwan', 'Home Loan', 'LKR 2,000,000')">View</button>
+            <button class="approve-btn" onclick="updateStatus('status2', 'Approved')">Approve</button>
+            <button class="reject-btn" onclick="updateStatus('status2', 'Rejected')">Reject</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Modal for View Application -->
+  <div class="modal" id="viewModal">
+    <div class="modal-content">
+      <span class="modal-close" onclick="closeModal()">&times;</span>
+      <h3>Application Details</h3>
+      <p><strong>Name:</strong> <span id="modalName"></span></p>
+      <p><strong>Loan Type:</strong> <span id="modalType"></span></p>
+      <p><strong>Amount:</strong> <span id="modalAmount"></span></p>
+    </div>
+  </div>
+
+  
+
+</body>
+</html>
